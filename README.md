@@ -8,7 +8,7 @@
 
 <a href="https://github.com/shubhamsharmass0001"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=E8734A&center=true&vCenter=true&width=620&lines=Multi-agent+LangGraph+workflows;RAG+over+1%2C000%2B+documents;LLM+failover+%2B+automated+evaluation;LeetCode+Guardian+%7C+Top+1.25%25" alt="Typing animation"/></a>
 
-<a href="https://shubhamsharmaportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
+<a href="https://shubhamdevportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/shubhamsharmass0001"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://codolio.com/profile/shubhamsharmass0001"><img src="https://img.shields.io/badge/Coding_Profiles-FF6B35?style=for-the-badge&logoColor=white" alt="Coding Profiles"/></a>
 <a href="mailto:shubhamsharmass0001@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
